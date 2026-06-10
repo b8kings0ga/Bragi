@@ -1,0 +1,46 @@
+{
+  "name": "divehubs-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc -b",
+    "test": "vitest run",
+    "demo:multicore": "node scripts/demo-multicore.mjs",
+    "bench:multicore": "node scripts/bench-multicore.mjs",
+    "bench:claims": "node scripts/bench-claims.mjs",
+    "bench:archive": "node scripts/bench-archive.mjs",
+    "smoke:product-v0": "node scripts/smoke-product-v0.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.4.0",
+    "@capacitor/barcode-scanner": "^3.0.2",
+    "@capacitor/cli": "^8.4.0",
+    "@capacitor/core": "^8.4.0",
+    "@capacitor/filesystem": "^8.1.2",
+    "@capacitor/share": "^8.0.1",
+    "@noble/ed25519": "^3.1.0",
+    "@noble/hashes": "^2.0.1",
+    "@sqlite.org/sqlite-wasm": "^3.53.0-build1",
+    "@zxing/browser": "^0.2.0",
+    "maplibre-gl": "^5.24.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-map-gl": "^8.1.1"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.2.16",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.2",
+    "jsdom": "^29.1.1",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.16",
+    "vitest": "^4.1.8"
+  }
+}

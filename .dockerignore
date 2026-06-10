@@ -1,0 +1,10 @@
+.bragi
+.bragi-archive-bench
+.bragi-nodes
+.git
+.nomad
+dist
+node_modules
+*.db
+*.db-shm
+*.db-wal

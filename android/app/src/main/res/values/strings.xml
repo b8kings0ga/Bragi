@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">DiveHubs</string>
+    <string name="title_activity_main">DiveHubs</string>
+    <string name="package_name">com.divehubs.app</string>
+    <string name="custom_url_scheme">com.divehubs.app</string>
+</resources>

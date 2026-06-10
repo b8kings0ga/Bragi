@@ -1,0 +1,19 @@
+{
+  "type": "activity.created",
+  "version": "0",
+  "body": {
+    "activity_type": "skydive",
+    "started_at": "RFC3339 timestamp",
+    "dz_name": "required string",
+    "dz_id": "optional string",
+    "aircraft": "optional string",
+    "exit_altitude_ft": "optional integer",
+    "deployment_altitude_ft": "optional integer",
+    "freefall_seconds": "optional integer",
+    "canopy": "optional string",
+    "discipline_labels": "optional array of short free-form labels, e.g. belly, 2-way, formation, tracking",
+    "jump_number": "optional integer",
+    "gear": "optional string",
+    "notes": "optional string"
+  }
+}
